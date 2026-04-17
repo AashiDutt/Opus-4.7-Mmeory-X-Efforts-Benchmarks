@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and env files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# macOS / editor artifacts
+.DS_Store
